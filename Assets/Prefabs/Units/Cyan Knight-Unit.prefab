@@ -1297,7 +1297,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa760ae9e5afdcc4496b89c0abe2309c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  uName: Cyan Knight
+  uName: Knight
   icon: {fileID: 21300000, guid: 30ad923225d69e047aaa38b10bc2d47c, type: 3}
   team: 0
   speed: 2

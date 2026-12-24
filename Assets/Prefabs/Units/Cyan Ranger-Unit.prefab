@@ -2729,7 +2729,7 @@ PrefabInstance:
     - target: {fileID: 2635654490789498017, guid: acb06c83f7f550d478d43c1b964709da,
         type: 3}
       propertyPath: uName
-      value: Cyan Ranger
+      value: Ranger
       objectReference: {fileID: 0}
     - target: {fileID: 2635654490789498017, guid: acb06c83f7f550d478d43c1b964709da,
         type: 3}

@@ -18,7 +18,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2635654490789498017, guid: acb06c83f7f550d478d43c1b964709da, type: 3}
       propertyPath: uName
-      value: Magenta Knight
+      value: Knight
       objectReference: {fileID: 0}
     - target: {fileID: 2635654490789498017, guid: acb06c83f7f550d478d43c1b964709da, type: 3}
       propertyPath: movement

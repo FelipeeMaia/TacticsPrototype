@@ -98,7 +98,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8480311533536968805, guid: 95472ff741e484a4198b99198db41b4d, type: 3}
       propertyPath: uName
-      value: Magenta Ranger
+      value: Ranger
       objectReference: {fileID: 0}
     - target: {fileID: 8787537013046130554, guid: 95472ff741e484a4198b99198db41b4d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
