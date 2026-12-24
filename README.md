@@ -4,7 +4,7 @@ A 3D turn-based tactics prototype built in Unity and C#. The prototype explores 
 
 [Play the WebGL demo on itch.io](https://brisantino.itch.io/tactics-prototype)
 
-![A turn in Tactics Prototype, from planning to execution](docs/tactics.gif.gif)
+![A turn in Tactics Prototype, from planning to execution](docs/tactics.gif)
 
 ## How to play
 
@@ -24,10 +24,10 @@ A 3D turn-based tactics prototype built in Unity and C#. The prototype explores 
 The repository uses **Unity 6000.3.0f1**, as recorded in [ProjectVersion.txt](ProjectSettings/ProjectVersion.txt).
 
 ```sh
-git clone https://github.com/FelipeeMaia/TaticsPrototype.git
+git clone https://github.com/FelipeeMaia/TacticsPrototype.git
 ```
 
-1. Open the cloned `TaticsPrototype` folder in Unity Hub.
+1. Open the cloned `TacticsPrototype` folder in Unity Hub.
 2. In Unity, open `Assets/Scenes/SampleScene.unity`.
 3. Press **Play** in the editor.
 
