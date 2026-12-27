@@ -2,7 +2,7 @@
 
 A 3D turn-based tactics prototype built in Unity and C#. The prototype explores planning a turn by queuing movement and attack commands before executing them.
 
-[Play the WebGL demo on itch.io](https://brisantino.itch.io/tactics-prototype)
+[Play the WebGL demo on itch.io](https://oneboltshort.itch.io/tactics-prototype)
 
 ![A turn in Tactics Prototype, from planning to execution](docs/tactics.gif.gif)
 
